@@ -1,4 +1,4 @@
-# Velocity Bikes — Premium Sports Bike Discovery Platform
+# SSP BIKES — Premium Sports Bike Discovery Platform
 
 Velocity Bikes is a premium full-stack sports bike discovery platform inspired by Ducati, Kawasaki, and Yamaha aesthetics. It features a dark-matte user interface with neon red highlights, glassmorphic elements, a 3D showroom orbit simulation, and side-by-side spec-duels.
 
