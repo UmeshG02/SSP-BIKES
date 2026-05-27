@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "f62ca898-986f-4eb4-be45-90b887999475",
+    "name": "Ducati",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Ducati_red_logo.svg/800px-Ducati_red_logo.svg.png",
+    "description": "Italian racing heritage, desmodromic valves, and premium styling.",
+    "createdAt": "2026-05-26T07:26:32.218Z",
+    "updatedAt": "2026-05-26T07:26:32.218Z"
+  },
+  {
+    "_id": "93cd23c2-0648-4c98-8b77-bbad74196586",
+    "name": "Kawasaki",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kawasaki_Heavy_Industries_Logo.svg/1200px-Kawasaki_Heavy_Industries_Logo.svg.png",
+    "description": "Bold green styling, supercharged speed, and raw engineering power.",
+    "createdAt": "2026-05-26T07:26:32.219Z",
+    "updatedAt": "2026-05-26T07:26:32.219Z"
+  },
+  {
+    "_id": "3b18b5e2-ee7e-44e3-ba80-1b5312f17bb7",
+    "name": "Yamaha",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Yamaha_Motor_Logo.svg/1200px-Yamaha_Motor_Logo.svg.png",
+    "description": "Crossplane crankshaft technology and racetrack performance.",
+    "createdAt": "2026-05-26T07:26:32.219Z",
+    "updatedAt": "2026-05-26T07:26:32.219Z"
+  },
+  {
+    "_id": "b43fb0bd-d7fb-4c79-b875-8e6d586e4589",
+    "name": "BMW",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/1200px-BMW.svg.png",
+    "description": "German precision engineering, electronic innovations, and symmetric speed.",
+    "createdAt": "2026-05-26T07:26:32.220Z",
+    "updatedAt": "2026-05-26T07:26:32.220Z"
+  },
+  {
+    "_id": "510145c5-cc62-4c74-b532-61cd6c88495f",
+    "name": "Honda",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Honda_Logo.svg/2000px-Honda_Logo.svg.png",
+    "description": "Legendary reliability, MotoGP engineering, and user-friendly control.",
+    "createdAt": "2026-05-26T07:26:32.220Z",
+    "updatedAt": "2026-05-26T07:26:32.220Z"
+  },
+  {
+    "_id": "6a5002a4-026d-45d8-aec5-9fec2223ea75",
+    "name": "Suzuki",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Suzuki_logo_2.svg/1200px-Suzuki_logo_2.svg.png",
+    "description": "Iconic models, aerodynamic supremacy, and unmatched sports touring performance.",
+    "createdAt": "2026-05-26T07:26:32.220Z",
+    "updatedAt": "2026-05-26T07:26:32.220Z"
+  },
+  {
+    "_id": "e4c8f29c-4420-45dc-babd-03bb368b0102",
+    "name": "Aprilia",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Aprilia_logo.svg/1200px-Aprilia_logo.svg.png",
+    "description": "Sublime V4 chassis setups and advanced racetrack electronics.",
+    "createdAt": "2026-05-26T07:26:32.221Z",
+    "updatedAt": "2026-05-26T07:26:32.221Z"
+  }
+]

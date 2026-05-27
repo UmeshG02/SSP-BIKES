@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "301986fc-4bc6-49ee-860b-1d8e9392cea4",
+    "email": "admin@sspbikes.com",
+    "password": "$2a$10$rJoLbgJk7dvYnNyQLcxJf.ZxTyqveHMczvcGy99aU3aJ2nvSf0CJG",
+    "role": "admin",
+    "createdAt": "2026-05-26T07:28:48.689Z",
+    "updatedAt": "2026-05-26T07:28:48.690Z"
+  },
+  {
+    "_id": "4068a0e7-88ba-46d1-898a-d43b410efa91",
+    "email": "admin@velocitybikes.com",
+    "password": "$2a$10$4x0/L1BzUdTxWi71K7Dty.PIzD5hzw9ERUjMBNAu4U/RqpAjJZsTC",
+    "role": "admin",
+    "createdAt": "2026-05-26T08:20:34.267Z",
+    "updatedAt": "2026-05-26T08:20:34.268Z"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "_id": "76721bc0-3823-4a70-8b9f-6a2be883b338",
+    "name": "Panigale V4 R",
+    "brand": "Ducati",
+    "price": 44995,
+    "releaseYear": 2024,
+    "engineCC": 998,
+    "horsepower": 218,
+    "topSpeed": 315,
+    "torque": 112,
+    "weight": 172,
+    "seatHeight": 830,
+    "fuelCapacity": 17,
+    "description": "The Ducati Panigale V4 R is the closest thing to a purebred MotoGP machine you can ride on the street. With carbon winglets, a dry clutch, and a screaming 998cc Desmosedici Stradale R engine, it represents the absolute pinnacle of Italian engineering.",
+    "images": [
+      "/images/ducati_panigale.png"
+    ],
+    "isFeatured": true,
+    "createdAt": "2026-05-26T07:26:32.221Z",
+    "updatedAt": "2026-05-26T07:26:32.221Z"
+  },
+  {
+    "_id": "42787888-b3d8-4126-81b8-29651f98faf1",
+    "name": "Ninja H2R",
+    "brand": "Kawasaki",
+    "price": 57500,
+    "releaseYear": 2023,
+    "engineCC": 998,
+    "horsepower": 310,
+    "topSpeed": 400,
+    "torque": 165,
+    "weight": 216,
+    "seatHeight": 830,
+    "fuelCapacity": 17,
+    "description": "A supercharged closed-course hypersport marvel. The Ninja H2R is a statement of ultimate engineering, putting out 310 horsepower and reaching speeds that defy description. Built purely for high-speed tracking and aerodynamic perfection.",
+    "images": [
+      "/images/kawasaki_h2r.png"
+    ],
+    "isFeatured": true,
+    "createdAt": "2026-05-26T07:26:32.222Z",
+    "updatedAt": "2026-05-26T07:26:32.222Z"
+  },
+  {
+    "_id": "0f914a79-62f6-4ea6-9349-47e8fda1bfd0",
+    "name": "YZF-R1M",
+    "brand": "Yamaha",
+    "price": 26999,
+    "releaseYear": 2024,
+    "engineCC": 998,
+    "horsepower": 200,
+    "topSpeed": 299,
+    "torque": 113,
+    "weight": 202,
+    "seatHeight": 860,
+    "fuelCapacity": 17,
+    "description": "Featuring Ohlins electronic racing suspension, full carbon fiber bodywork, and advanced telemetry logging, the YZF-R1M is Yamaha's ultimate track weapon, leveraging GP-derived engine internals and crossplane power.",
+    "images": [
+      "/images/yamaha_r1m.png"
+    ],
+    "isFeatured": true,
+    "createdAt": "2026-05-26T07:26:32.222Z",
+    "updatedAt": "2026-05-26T07:26:32.222Z"
+  },
+  {
+    "_id": "6c2db4c4-7708-487b-be37-5f28fd524f18",
+    "name": "S 1000 RR",
+    "brand": "BMW",
+    "price": 18295,
+    "releaseYear": 2024,
+    "engineCC": 999,
+    "horsepower": 205,
+    "topSpeed": 303,
+    "torque": 113,
+    "weight": 197,
+    "seatHeight": 824,
+    "fuelCapacity": 16.5,
+    "description": "The benchmark of the superbike segment. Offering razor-sharp handling, standard ShiftCam technology, and unparalleled rider aid integration, it is the ultimate everyday track weapon.",
+    "images": [
+      "/images/bmw_s1000rr.png"
+    ],
+    "isFeatured": true,
+    "createdAt": "2026-05-26T07:26:32.223Z",
+    "updatedAt": "2026-05-26T07:26:32.223Z"
+  },
+  {
+    "_id": "3e017eba-9680-4275-bdcc-a78ae9f343c4",
+    "name": "CBR1000RR-R Fireblade SP",
+    "brand": "Honda",
+    "price": 28900,
+    "releaseYear": 2024,
+    "engineCC": 1000,
+    "horsepower": 215,
+    "topSpeed": 299,
+    "torque": 113,
+    "weight": 201,
+    "seatHeight": 830,
+    "fuelCapacity": 16.1,
+    "description": "Designed specifically for track domination. Built with direct HRC technical expertise, featuring RC213V-S MotoGP heritage, advanced aerodynamic winglets, and high-spec Ohlins suspension.",
+    "images": [
+      "/images/honda_fireblade.png"
+    ],
+    "isFeatured": false,
+    "createdAt": "2026-05-26T07:26:32.223Z",
+    "updatedAt": "2026-05-26T07:26:32.223Z"
+  },
+  {
+    "_id": "4615986c-f67d-4a9c-ad06-333608e72f67",
+    "name": "Hayabusa",
+    "brand": "Suzuki",
+    "price": 19099,
+    "releaseYear": 2024,
+    "engineCC": 1340,
+    "horsepower": 190,
+    "topSpeed": 299,
+    "torque": 150,
+    "weight": 264,
+    "seatHeight": 800,
+    "fuelCapacity": 20,
+    "description": "The ultimate sportbike. The third-generation Suzuki Hayabusa offers legendary speed, aerodynamics, and an incredibly refined torque delivery from its monumental 1340cc inline-four engine.",
+    "images": [
+      "/images/suzuki_hayabusa.png"
+    ],
+    "isFeatured": false,
+    "createdAt": "2026-05-26T07:26:32.224Z",
+    "updatedAt": "2026-05-26T07:26:32.224Z"
+  },
+  {
+    "_id": "c407e775-27b9-4424-a60c-44636565b310",
+    "name": "RSV4 Factory 1100",
+    "brand": "Aprilia",
+    "price": 25999,
+    "releaseYear": 2024,
+    "engineCC": 1099,
+    "horsepower": 217,
+    "topSpeed": 305,
+    "torque": 125,
+    "weight": 202,
+    "seatHeight": 845,
+    "fuelCapacity": 17.9,
+    "description": "Powered by a masterpiece 65-degree V4 engine, the RSV4 Factory offers one of the most sublime chassis setups ever created, delivering extreme speed and surgical precision in corners.",
+    "images": [
+      "/images/aprilia_rsv4.png"
+    ],
+    "isFeatured": false,
+    "createdAt": "2026-05-26T07:26:32.224Z",
+    "updatedAt": "2026-05-26T07:26:32.224Z"
+  },
+  {
+    "_id": "9aeacb33-4318-42ea-8c6f-731d3ec6519f",
+    "name": "Kawasaki Z900 ",
+    "brand": "Kawasaki",
+    "price": 13036,
+    "releaseYear": 2026,
+    "engineCC": 948,
+    "horsepower": 190,
+    "topSpeed": 253,
+    "torque": 9500,
+    "weight": 212,
+    "seatHeight": 830,
+    "fuelCapacity": 17,
+    "description": "The Kawasaki Z900 is a highly popular, inline-four middleweight naked streetfighter known for offering an explosive yet manageable liter-class performance at a highly competitive price point. Featuring Kawasaki’s aggressive \"Sugomi\" design language, it functions as an excellent, value-packed entry point into high-performance motorcycling",
+    "images": [
+      "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/--standard1761118078928.jpg?q=80"
+    ],
+    "isFeatured": true,
+    "createdAt": "2026-05-26T08:05:38.065Z",
+    "updatedAt": "2026-05-26T08:07:30.020Z"
+  }
+]
